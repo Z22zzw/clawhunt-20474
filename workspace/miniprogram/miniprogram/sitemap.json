@@ -1,0 +1,9 @@
+{
+  "desc": "本地模拟脱敏小程序 sitemap 配置",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}
