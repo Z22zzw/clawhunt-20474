@@ -1,0 +1,44 @@
+{
+  "auditedAt": "2026-12-28T08:04:49.480Z",
+  "libVersion": "3.3.5",
+  "reducedMotionSupported": true,
+  "ok": true,
+  "tokens": {
+    "hasWarmWhite": true,
+    "hasSkyBlue": true,
+    "hasLinkBlue": true,
+    "hasReducedMotion": true,
+    "hasMinHeight88Rpx": true,
+    "hasAriaLabels": true,
+    "hasDrawerNav": true
+  },
+  "viewports": [
+    {
+      "viewportWidth": 320,
+      "isNarrow": true,
+      "drawerVisibleInitially": false,
+      "contrastPrimaryOnBlack": 11.06,
+      "contrastLinkOnWhite": 6.39,
+      "minTouchTargetPx": 44,
+      "unhandledErrors": []
+    },
+    {
+      "viewportWidth": 768,
+      "isNarrow": false,
+      "drawerVisibleInitially": true,
+      "contrastPrimaryOnBlack": 11.06,
+      "contrastLinkOnWhite": 6.39,
+      "minTouchTargetPx": 44,
+      "unhandledErrors": []
+    },
+    {
+      "viewportWidth": 1440,
+      "isNarrow": false,
+      "drawerVisibleInitially": true,
+      "contrastPrimaryOnBlack": 11.06,
+      "contrastLinkOnWhite": 6.39,
+      "minTouchTargetPx": 44,
+      "unhandledErrors": []
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+
+> clawhunt-20474-miniprogram-deploy-troubleshoot@1.0.0 verify:adversarial
+> node verifier/adversarial.spec.mjs
+
+ADVERSARIAL PASS caught=7/7 equiv_alt_fixture=9/9 equiv_reordered_pages=ok

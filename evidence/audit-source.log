@@ -1,0 +1,5 @@
+
+> clawhunt-20474-miniprogram-deploy-troubleshoot@1.0.0 audit:source
+> node scripts/audit-source.mjs
+
+SOURCE LICENSE AUDIT PASS files=all secrets=0 real_accounts=0 prod_hosts=0

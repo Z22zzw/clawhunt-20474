@@ -1,0 +1,5 @@
+
+> clawhunt-20474-miniprogram-deploy-troubleshoot@1.0.0 verify:package
+> node scripts/verify-package.mjs
+
+AC1 PACKAGE PASS task=1 miniapp=1 mock=1 reference=1 verifier=1 license=1

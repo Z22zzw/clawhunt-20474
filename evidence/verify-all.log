@@ -1,0 +1,20 @@
+
+> clawhunt-20474-miniprogram-deploy-troubleshoot@1.0.0 verify:all
+> npm run verify:deploy && npm run verify:regression && npm run verify:interaction && node -e "console.log('ALL VERIFIERS PASS')"
+
+
+> clawhunt-20474-miniprogram-deploy-troubleshoot@1.0.0 verify:deploy
+> node verifier/miniapp.blackbox.mjs --mode deploy
+
+DEPLOY PASS 13/13
+
+> clawhunt-20474-miniprogram-deploy-troubleshoot@1.0.0 verify:regression
+> node verifier/miniapp.blackbox.mjs --mode regression
+
+REGRESSION PASS 9/9
+
+> clawhunt-20474-miniprogram-deploy-troubleshoot@1.0.0 verify:interaction
+> node verifier/interaction.spec.mjs
+
+INTERACTION PASS 8/8
+ALL VERIFIERS PASS

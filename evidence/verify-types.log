@@ -1,0 +1,4 @@
+
+> clawhunt-20474-miniprogram-deploy-troubleshoot@1.0.0 verify:types
+> tsc --noEmit -p verifier/tsconfig.json
+

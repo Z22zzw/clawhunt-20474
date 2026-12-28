@@ -1,0 +1,6 @@
+
+> clawhunt-20474-miniprogram-deploy-troubleshoot@1.0.0 reproduce-faults
+> node scripts/reproduce-faults.mjs
+
+FAULT DETAIL root=1 page=1 env=1 proxy=1 asset=1 health=1 peer=1 missingPages=pages/legacy/index
+FAULT REPRODUCED root=1 page=1 proxy=1 asset=1 health=1
