@@ -1,0 +1,24 @@
+<view class="app-shell">
+  <side-nav activeGroup="my-orders" isNarrow="{{isNarrow}}" drawerOpen="{{drawerOpen}}" />
+  <view class="main-canvas">
+    <view class="tonal-zone">
+      <text class="section-title">我的工单列表</text>
+      <view wx:if="{{loading}}" class="loading-indicator">正在加载工单...</view>
+      <view wx:elif="{{errorMessage}}" class="status-banner status-banner--error">
+        <text>{{errorMessage}}</text>
+        <button class="pill-btn pill-btn--ghost" bindtap="loadOrders">重试</button>
+      </view>
+      <view wx:elif="{{orders.length === 0}}" class="empty-box">暂无工单记录</view>
+      <view wx:else>
+        <view wx:for="{{orders}}" wx:key="id" class="order-item">
+          <text class="order-id">{{item.id}} · {{item.categoryLabel}}（{{item.status}}）</text>
+          <text>{{item.slotLabel}}</text>
+          <text>{{item.addressText}}</text>
+          <button wx:if="{{item.status === 'scheduled'}}" class="pill-btn pill-btn--ghost" data-id="{{item.id}}" bindtap="onCancelOrder">
+            取消工单
+          </button>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

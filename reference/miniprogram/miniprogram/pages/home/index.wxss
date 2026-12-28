@@ -1,0 +1,74 @@
+.address-list,
+.slot-list,
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.category-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  margin-bottom: 20rpx;
+}
+
+.pill-chip {
+  border-radius: 28rpx;
+  padding: 20rpx 26rpx;
+  background-color: #f6f8fa;
+  border: 2rpx solid transparent;
+}
+
+.pill-chip--active {
+  background-color: #e6f4ff;
+  border-color: #9dd2ff;
+}
+
+.pill-chip--disabled {
+  opacity: 0.5;
+}
+
+.chip-title {
+  display: block;
+  font-weight: 600;
+  color: #111827;
+}
+
+.chip-sub {
+  display: block;
+  font-size: 24rpx;
+  color: #4b5563;
+}
+
+.issue-input {
+  width: 100%;
+  min-height: 140rpx;
+  padding: 20rpx 24rpx;
+  border-radius: 24rpx;
+  background-color: #faf9f9;
+  border: 2rpx solid #e5e7eb;
+  margin-bottom: 24rpx;
+  box-sizing: border-box;
+}
+
+.empty-box {
+  padding: 28rpx;
+  border-radius: 24rpx;
+  background-color: #f9fafb;
+  color: #4b5563;
+}
+
+.order-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #eceeef;
+}
+
+.confirm-actions {
+  display: flex;
+  gap: 16rpx;
+  margin-top: 16rpx;
+}

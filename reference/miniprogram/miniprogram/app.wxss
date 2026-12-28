@@ -1,0 +1,99 @@
+/* DESIGN_2 原生小程序设计令牌：暖白画布 + 天蓝主色黑字 + 柔和光晕 + pill 控件 */
+page {
+  background-color: #faf9f9;
+  color: #111827;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background-color: #faf9f9;
+}
+
+.main-canvas {
+  flex: 1;
+  padding: 36rpx 40rpx;
+  box-sizing: border-box;
+}
+
+.tonal-zone {
+  background-color: #ffffff;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  margin-bottom: 28rpx;
+  box-shadow: 0 12rpx 36rpx rgba(157, 210, 255, 0.22);
+}
+
+.section-title {
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 18rpx;
+}
+
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 88rpx;
+  padding: 0 40rpx;
+  border-radius: 999rpx;
+  background-color: #9dd2ff;
+  color: #111827;
+  font-weight: 600;
+  font-size: 30rpx;
+  border: none;
+  box-shadow: 0 8rpx 24rpx rgba(157, 210, 255, 0.45);
+}
+
+.pill-btn--disabled {
+  background-color: #e5e7eb;
+  color: #6b7280;
+  box-shadow: none;
+}
+
+.pill-btn--ghost {
+  background-color: #f3f4f6;
+  color: #111827;
+  box-shadow: none;
+}
+
+.text-link {
+  color: #0b57d0;
+  font-size: 26rpx;
+  font-weight: 500;
+}
+
+.status-banner {
+  border-radius: 24rpx;
+  padding: 20rpx 26rpx;
+  margin-bottom: 24rpx;
+  font-size: 26rpx;
+}
+
+.status-banner--error {
+  background-color: #fef2f2;
+  color: #991b1b;
+}
+
+.status-banner--success {
+  background-color: #eff8ff;
+  color: #0b57d0;
+}
+
+.reduced-motion,
+.reduced-motion * {
+  transition: none !important;
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer-panel,
+  .loading-indicator {
+    transition: none;
+    animation: none;
+  }
+}

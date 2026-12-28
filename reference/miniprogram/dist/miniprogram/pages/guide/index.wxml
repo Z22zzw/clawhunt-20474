@@ -1,0 +1,11 @@
+<view class="app-shell">
+  <side-nav activeGroup="service-guide" isNarrow="{{isNarrow}}" drawerOpen="{{drawerOpen}}" />
+  <view class="main-canvas">
+    <view class="tonal-zone">
+      <text class="section-title">家政维修服务说明</text>
+      <text class="guide-paragraph">1. 服务类别：水电维修、空调清洗、门锁检修、家电排查。</text>
+      <text class="guide-paragraph">2. 取消规则：上门前可随时取消预约，系统将自动释放师傅时段，已取消工单不可重复取消。</text>
+      <text class="guide-paragraph">3. 测试声明：本页面及全部接口均为本地脱敏模拟环境，测试专线 000-0000-0000。</text>
+    </view>
+  </view>
+</view>

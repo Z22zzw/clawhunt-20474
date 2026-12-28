@@ -1,0 +1,29 @@
+{
+  "name": "clawhunt-20474-miniprogram-deploy-troubleshoot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WeChat Mini Program deployment troubleshooting benchmark task (home repair booking, mock API, reference solution, and blackbox verifier).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "verify:package": "node scripts/verify-package.mjs",
+    "reproduce-faults": "node scripts/reproduce-faults.mjs",
+    "verify:smoke": "node scripts/verify-smoke.mjs",
+    "verify:deploy": "node verifier/miniapp.blackbox.mjs --mode deploy",
+    "verify:regression": "node verifier/miniapp.blackbox.mjs --mode regression",
+    "verify:interaction": "node verifier/interaction.spec.mjs",
+    "verify:adversarial": "node verifier/adversarial.spec.mjs",
+    "verify:types": "tsc --noEmit -p verifier/tsconfig.json",
+    "verify:all": "npm run verify:deploy && npm run verify:regression && npm run verify:interaction && node -e \"console.log('ALL VERIFIERS PASS')\"",
+    "audit:source": "node scripts/audit-source.mjs",
+    "ci:dryrun": "node scripts/miniprogram-ci-dryrun.mjs"
+  },
+  "devDependencies": {
+    "miniprogram-ci": "1.9.27",
+    "typescript": "5.4.5"
+  }
+}

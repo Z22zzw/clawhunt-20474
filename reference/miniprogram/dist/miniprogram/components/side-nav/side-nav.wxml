@@ -1,0 +1,29 @@
+<view class="side-nav-root {{isNarrow ? 'side-nav--narrow' : 'side-nav--wide'}} {{reducedMotion ? 'reduced-motion' : ''}}">
+  <view wx:if="{{isNarrow}}" class="drawer-toolbar">
+    <button class="pill-btn pill-btn--ghost drawer-toggle" bindtap="onToggleDrawer" aria-label="展开导航抽屉">
+      {{drawerOpen ? '关闭菜单' : '导航菜单'}}
+    </button>
+    <text class="brand-title">安居快修</text>
+  </view>
+
+  <view wx:if="{{!isNarrow || drawerOpen}}" class="drawer-panel" role="navigation" aria-label="主导航">
+    <view class="brand-header">
+      <text class="brand-name">安居快修</text>
+      <text class="brand-sub">家政维修预约台</text>
+    </view>
+
+    <view class="nav-list">
+      <view
+        wx:for="{{groups}}"
+        wx:key="id"
+        class="nav-item {{activeGroup === item.id ? 'nav-item--active' : ''}}"
+        data-group="{{item.id}}"
+        bindtap="onSelectGroup"
+        role="button"
+      >
+        <text class="nav-item-label">{{item.label}}</text>
+        <text class="nav-item-desc">{{item.desc}}</text>
+      </view>
+    </view>
+  </view>
+</view>

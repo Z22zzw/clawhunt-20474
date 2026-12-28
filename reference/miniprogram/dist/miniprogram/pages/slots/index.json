@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "安居快修 · 师傅时段",
+  "usingComponents": {
+    "side-nav": "../../components/side-nav/side-nav"
+  }
+}

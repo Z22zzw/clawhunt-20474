@@ -1,0 +1,133 @@
+<view class="app-shell {{reducedMotion ? 'reduced-motion' : ''}}">
+  <side-nav
+    activeGroup="{{activeGroup}}"
+    isNarrow="{{isNarrow}}"
+    drawerOpen="{{drawerOpen}}"
+    reducedMotion="{{reducedMotion}}"
+    bind:select="onNavSelect"
+    bind:toggleDrawer="onToggleDrawer"
+  />
+
+  <view class="main-canvas">
+    <view wx:if="{{loading}}" class="tonal-zone loading-indicator" role="status">
+      <text>正在加载地址与师傅排班时段...</text>
+    </view>
+
+    <view wx:if="{{errorMessage}}" class="status-banner status-banner--error" role="alert">
+      <text>{{errorMessage}}</text>
+      <button class="pill-btn pill-btn--ghost retry-btn" bindtap="onRetry">重新加载</button>
+    </view>
+
+    <view wx:if="{{toastMessage}}" class="status-banner status-banner--success" role="status">
+      <text>{{toastMessage}}</text>
+    </view>
+
+    <block wx:if="{{activeGroup === 'new-repair'}}">
+      <view class="tonal-zone">
+        <text class="section-title">1. 选择服务地址</text>
+        <view class="address-list">
+          <view
+            wx:for="{{addresses}}"
+            wx:key="id"
+            class="pill-chip {{selectedAddressId === item.id ? 'pill-chip--active' : ''}}"
+            data-id="{{item.id}}"
+            bindtap="onSelectAddress"
+          >
+            <text class="chip-title">{{item.label}}</text>
+            <text class="chip-sub">{{item.detail}}</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="tonal-zone">
+        <text class="section-title">2. 选择维修类别与师傅时段</text>
+        <view class="category-row">
+          <button
+            wx:for="{{categories}}"
+            wx:key="id"
+            class="pill-btn {{selectedCategory === item.id ? '' : 'pill-btn--ghost'}}"
+            data-category="{{item.id}}"
+            bindtap="onSelectCategory"
+          >
+            {{item.label}}
+          </button>
+        </view>
+
+        <view wx:if="{{slots.length === 0}}" class="empty-box">
+          <text>当前维修类别暂无可用师傅时段，请切换类别或日期。</text>
+        </view>
+        <view wx:else class="slot-list">
+          <view
+            wx:for="{{slots}}"
+            wx:key="id"
+            class="pill-chip {{selectedSlotId === item.id ? 'pill-chip--active' : ''}} {{!item.available ? 'pill-chip--disabled' : ''}}"
+            data-id="{{item.id}}"
+            bindtap="onSelectSlot"
+          >
+            <text>{{item.date}} {{item.window}} · {{item.masterName}}</text>
+            <text class="text-link">{{item.available ? '可预约' : '已约满'}}</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="tonal-zone">
+        <text class="section-title">3. 填写故障说明并提交</text>
+        <textarea
+          class="issue-input"
+          value="{{issueText}}"
+          placeholder="请简要描述故障现象，例如：厨房下水管接头轻微渗水"
+          bindinput="onIssueInput"
+          aria-label="故障问题描述"
+        />
+        <button
+          class="pill-btn {{submitDisabled ? 'pill-btn--disabled' : ''}}"
+          disabled="{{submitDisabled}}"
+          bindtap="onSubmitRepair"
+        >
+          {{submitting ? '正在提交报修...' : '立即提交报修'}}
+        </button>
+      </view>
+    </block>
+
+    <block wx:elif="{{activeGroup === 'my-orders'}}">
+      <view class="tonal-zone">
+        <text class="section-title">我的报修工单</text>
+        <view wx:if="{{orders.length === 0}}" class="empty-box">
+          <text>暂无报修工单记录，点击左侧“新建报修”即可预约上门。</text>
+        </view>
+        <view wx:else class="order-list">
+          <view wx:for="{{orders}}" wx:key="id" class="order-row">
+            <view>
+              <text class="order-title">{{item.categoryLabel}} · {{item.status}}</text>
+              <text class="order-meta">{{item.slotLabel}} | {{item.addressText}}</text>
+              <text class="order-issue">{{item.issue}}</text>
+            </view>
+            <button
+              wx:if="{{item.status === 'scheduled'}}"
+              class="pill-btn pill-btn--ghost"
+              data-id="{{item.id}}"
+              bindtap="onAskCancelOrder"
+            >
+              取消工单
+            </button>
+          </view>
+        </view>
+      </view>
+    </block>
+
+    <block wx:else>
+      <view class="tonal-zone">
+        <text class="section-title">服务说明（本地脱敏测试版）</text>
+        <text>支持水电维修、空调清洗、门锁检修等预约流程，全部数据为虚构测试 fixture，不涉及真实支付或外部账号。</text>
+      </view>
+    </block>
+
+    <view wx:if="{{cancelConfirmOrderId}}" class="tonal-zone confirm-box" role="dialog" aria-label="取消工单确认">
+      <text class="section-title">确认取消工单 {{cancelConfirmOrderId}}？</text>
+      <view class="confirm-actions">
+        <button class="pill-btn" bindtap="onConfirmCancelOrder">确认取消</button>
+        <button class="pill-btn pill-btn--ghost" bindtap="onDismissCancelOrder">暂不取消</button>
+      </view>
+    </view>
+  </view>
+</view>

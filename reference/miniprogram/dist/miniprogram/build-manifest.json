@@ -1,0 +1,12 @@
+{
+  "builtAt": "2026-12-28T08:04:47.738Z",
+  "sourceRoot": "miniprogram/",
+  "outputDir": "dist/miniprogram",
+  "libVersion": "3.3.5",
+  "pages": [
+    "pages/home/index",
+    "pages/slots/index",
+    "pages/orders/index",
+    "pages/guide/index"
+  ]
+}

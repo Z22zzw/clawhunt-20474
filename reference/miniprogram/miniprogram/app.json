@@ -1,0 +1,16 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/slots/index",
+    "pages/orders/index",
+    "pages/guide/index"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#faf9f9",
+    "navigationBarTitleText": "安居快修 · 家政预约",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#faf9f9"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,5 @@
+.guide-paragraph {
+  display: block;
+  margin-bottom: 16rpx;
+  color: #374151;
+}

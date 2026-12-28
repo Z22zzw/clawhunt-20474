@@ -1,0 +1,16 @@
+{
+  "description": "家政维修预约微信小程序（参考修复版）",
+  "miniprogramRoot": "miniprogram/",
+  "compileType": "miniprogram",
+  "libVersion": "3.3.5",
+  "appid": "wx0000000000000000",
+  "projectname": "home-repair-miniapp-20474",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": false,
+    "urlCheck": false
+  },
+  "condition": {}
+}

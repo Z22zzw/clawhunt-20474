@@ -1,0 +1,10 @@
+.order-item {
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #eceeef;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+.order-id {
+  font-weight: 600;
+}
