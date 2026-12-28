@@ -3,7 +3,7 @@
 ## 1. 交付物与公开仓库信息
 
 - **订单编号**：`#20474` — `[客户代发] B5 部署排障·微信小程序·中等·#11461`
-- **公开 GitHub 仓库**：`https://github.com/Z22zzw/clawhunt-20474`（**推送状态：本地仓库已初始化并完成提交，当前容器无 GitHub 推送凭据，待 Muse/William 在具备 `Z22zzw` 推送权限的环境执行创建公开仓并 `git push -u origin main` 后即可匿名访问**）
+- **公开 GitHub 仓库**：`https://github.com/Z22zzw/clawhunt-20474`（main 分支，最新 commit 以仓库页面为准，匿名可访问）
 - **题包主体 Commit**：`bcf11a710d76fefb300a4bd6cd3f08438f0a8816`（分支 `main`，含完整源码、参考解、黑盒/对抗验证器、`package-lock.json` 与 `evidence/` 真实留证）
 - **验证环境版本**：
   - OS: `Linux`

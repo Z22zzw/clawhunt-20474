@@ -1,6 +1,0 @@
-.slot-row {
-  display: flex;
-  justify-content: space-between;
-  padding: 18rpx 0;
-  border-bottom: 1rpx solid #eceeef;
-}

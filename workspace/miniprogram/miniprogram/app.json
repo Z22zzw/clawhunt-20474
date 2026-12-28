@@ -3,7 +3,8 @@
     "pages/home/index",
     "pages/slots/index",
     "pages/orders/index",
-    "pages/guide/index"
+    "pages/guide/index",
+    "pages/legacy/index"
   ],
   "window": {
     "navigationBarBackgroundColor": "#faf9f9",
