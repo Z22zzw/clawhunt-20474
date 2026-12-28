@@ -4,7 +4,7 @@
 
 - **订单编号**：`#20474` — `[客户代发] B5 部署排障·微信小程序·中等·#11461`
 - **公开 GitHub 仓库**：`https://github.com/Z22zzw/clawhunt-20474`（main 分支，最新 commit 以仓库页面为准，匿名可访问）
-- **题包主体 Commit**：`bcf11a710d76fefb300a4bd6cd3f08438f0a8816`（分支 `main`，含完整源码、参考解、黑盒/对抗验证器、`package-lock.json` 与 `evidence/` 真实留证）
+- **题包主体 Commit**：`8da8bae44610a791b507fa49d58d1e6ffda7e832`（分支 `main`，含完整源码、参考解、黑盒/对抗验证器、`package-lock.json` 与 `evidence/` 真实留证）
 - **验证环境版本**：
   - OS: `Linux`
   - Node.js: `v24.22.1`（`engines` 要求 `>=20.11.0`，`Dockerfile` 锁定 `node:20.11-bookworm-slim`）
