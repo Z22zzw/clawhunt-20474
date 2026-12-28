@@ -1,0 +1,103 @@
+{
+  "addresses": [
+    {
+      "id": "addr_101",
+      "label": "家（默认）",
+      "district": "示例区",
+      "detail": "示例区安居测试路 101 号 2 栋 302",
+      "contactName": "林测试",
+      "contactPhone": "000-0000-0101"
+    },
+    {
+      "id": "addr_102",
+      "label": "工作室",
+      "district": "示例区",
+      "detail": "示例区青松模拟街 88 号 B 座 506",
+      "contactName": "周模拟",
+      "contactPhone": "000-0000-0102"
+    },
+    {
+      "id": "addr_103",
+      "label": "长辈住所",
+      "district": "样例新区",
+      "detail": "样例新区明月测试巷 16 号 1 单元 201",
+      "contactName": "陈样例",
+      "contactPhone": "000-0000-0103"
+    }
+  ],
+  "slots": [
+    {
+      "id": "slot_20261229_01",
+      "date": "2026-12-29",
+      "window": "09:00-11:00",
+      "category": "plumbing",
+      "masterName": "张师傅（测试）",
+      "rating": 4.9,
+      "available": true
+    },
+    {
+      "id": "slot_20261229_02",
+      "date": "2026-12-29",
+      "window": "14:00-16:00",
+      "category": "plumbing",
+      "masterName": "王师傅（测试）",
+      "rating": 4.8,
+      "available": true
+    },
+    {
+      "id": "slot_20261229_03",
+      "date": "2026-12-29",
+      "window": "10:00-12:00",
+      "category": "ac",
+      "masterName": "李师傅（测试）",
+      "rating": 4.9,
+      "available": true
+    },
+    {
+      "id": "slot_20261229_04",
+      "date": "2026-12-29",
+      "window": "15:00-17:00",
+      "category": "lock",
+      "masterName": "赵师傅（测试）",
+      "rating": 5.0,
+      "available": true
+    },
+    {
+      "id": "slot_20261230_01",
+      "date": "2026-12-30",
+      "window": "09:30-11:30",
+      "category": "plumbing",
+      "masterName": "张师傅（测试）",
+      "rating": 4.9,
+      "available": false
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_1001",
+      "requestId": "req_seed_1001",
+      "addressId": "addr_101",
+      "addressText": "示例区安居测试路 101 号 2 栋 302",
+      "category": "plumbing",
+      "categoryLabel": "水电维修",
+      "slotId": "slot_20261230_01",
+      "slotLabel": "2026-12-30 09:30-11:30 · 张师傅（测试）",
+      "issue": "厨房水槽下水管轻微渗水",
+      "status": "scheduled",
+      "createdAt": "2026-12-28T09:00:00.000Z"
+    },
+    {
+      "id": "ord_1002",
+      "requestId": "req_seed_1002",
+      "addressId": "addr_102",
+      "addressText": "示例区青松模拟街 88 号 B 座 506",
+      "category": "ac",
+      "categoryLabel": "空调清洗",
+      "slotId": "slot_hist_001",
+      "slotLabel": "2026-12-26 14:00-16:00 · 李师傅（测试）",
+      "issue": "客厅挂机滤网异响清洗",
+      "status": "completed",
+      "createdAt": "2026-12-25T10:30:00.000Z"
+    }
+  ]
+}

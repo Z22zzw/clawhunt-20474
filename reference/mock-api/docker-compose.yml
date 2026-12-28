@@ -1,0 +1,44 @@
+services:
+  slot-api:
+    build: .
+    command: ["node", "src/slot-service.mjs"]
+    environment:
+      SLOT_PORT: "8789"
+    networks:
+      - repair-net
+
+  order-api:
+    build: .
+    command: ["node", "src/order-service.mjs"]
+    environment:
+      ORDER_PORT: "8788"
+      SLOT_UPSTREAM: "http://slot-api:8789"
+    depends_on:
+      - slot-api
+    networks:
+      - repair-net
+
+  gateway-proxy:
+    build: .
+    command: ["node", "src/proxy-server.mjs"]
+    ports:
+      - "127.0.0.1:8787:8787"
+    environment:
+      PROXY_PORT: "8787"
+      ORDER_UPSTREAM: "http://order-api:8788"
+      SLOT_UPSTREAM: "http://slot-api:8789"
+      UPSTREAM_TIMEOUT_MS: "3000"
+    depends_on:
+      - order-api
+      - slot-api
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+    networks:
+      - repair-net
+
+networks:
+  repair-net:
+    driver: bridge
